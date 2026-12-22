@@ -1,0 +1,81 @@
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Mirror the published site
+        run: |
+          set -euo pipefail
+          BASE="https://site-fe9a8fbc3f0d453fb259de4f018156b0.freebuff.page"
+          OUT="_site"
+          rm -rf "$OUT"
+          mkdir -p "$OUT"
+          get() {
+            mkdir -p "$OUT/$(dirname "$1")"
+            curl -fsSL --retry 4 --retry-delay 2 "$BASE$2" -o "$OUT/$1"
+          }
+          # Pages (clean URLs)
+          get index.html /
+          get privacidade.html /privacidade
+          get termos.html /termos
+          get cookies.html /cookies
+          get suporte.html /suporte
+          get apagar-conta.html /apagar-conta
+          get en/privacy.html /en/privacy
+          get en/terms.html /en/terms
+          get en/cookies.html /en/cookies
+          get en/support.html /en/support
+          # Code and styles
+          for f in app.js data.js styles.css ads.js sentry.js auth-config.js auth-supabase.js cloud-data.js cloud-sync.js apagar-conta.js manifest.webmanifest assets/icon-180.png assets/icon-192.png assets/icon-512.png assets/logo-globe.svg assets/logo-mark.svg assets/logo-monogram.svg; do
+            get "$f" "/$f"
+          done
+          # Images and flags used by the pages
+          cat _site/*.html _site/en/*.html _site/*.js _site/*.css _site/manifest.webmanifest \
+            | grep -oE 'assets/[A-Za-z0-9_./-]+\.(jpg|jpeg|png|svg|webp)' | sort -u > /tmp/refs.txt
+          for f in $(cat /tmp/refs.txt); do
+            [ -f "$OUT/$f" ] || get "$f" "/$f"
+          done
+          for code in ar at bd be br ca ch cl cn co cu cy de dk eg es fi fr gb gr hu id ie il in it jm jp kh kr lb lk ma mn mt mx my nl no pe ph pk pl pt ru se th tn tr tw us vn; do
+            get "assets/flags/$code.png" "/assets/flags/$code.png"
+          done
+          get assets/img/avatars/diego.jpg /assets/img/avatars/diego.jpg
+          get assets/img/avatars/marta.jpg /assets/img/avatars/marta.jpg
+          # Post images and reels shared from the website
+          for n in 1 2 3 4 5 6 7; do
+            get "post-10-new-look-$n.jpg" "/post-10-new-look-$n.jpg"
+            get "post-11-community-$n.jpg" "/post-11-community-$n.jpg"
+          done
+          get post-9-three-steps.png /post-9-three-steps.png
+          for f in reel-5-japan.mp4 reel-6-mexico.mp4 reel-7-italy.mp4; do
+            get "$f" "/$f"
+          done
+          touch "$OUT/.nojekyll"
+          echo "files: $(find "$OUT" -type f | wc -l)"
+
+      - name: Push to gh-pages
+        run: |
+          set -euo pipefail
+          cd _site
+          git init -q
+          git checkout -q -b gh-pages
+          git config user.name "World Bites"
+          git config user.email "worldbitesco@gmail.com"
+          git add -A
+          git commit -q -m "Publish worldbites.world"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
