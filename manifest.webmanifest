@@ -1,0 +1,25 @@
+{
+  "name": "World Bites",
+  "short_name": "World Bites",
+  "description": "Receitas de 52 países filtradas pelas tuas alergias, intolerâncias e escolhas alimentares.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBF6ED",
+  "theme_color": "#12382E",
+  "lang": "pt-PT",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
