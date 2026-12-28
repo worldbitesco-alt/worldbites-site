@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="World Bites">
+  <defs>
+    <clipPath id="plate"><circle cx="256" cy="256" r="158.7"/></clipPath>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#12382E"/>
+  <g clip-path="url(#plate)">
+    <rect width="512" height="512" fill="#FBF6ED"/>
+    <polygon points="291.8,56.3 261.1,128.0 286.7,189.4 250.9,250.9 276.5,312.3 240.6,368.6 204.8,430.1 620,620 -100,620" fill="#E9612C"/>
+    <polyline points="291.8,56.3 261.1,128.0 286.7,189.4 250.9,250.9 276.5,312.3 240.6,368.6 204.8,430.1" fill="none" stroke="#12382E" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Apagar conta · World Bites</title>
+<meta name="description" content="Pede a eliminação da tua conta World Bites e dos dados associados. Podes fazê-lo na app ou através desta página, sem precisares de instalar nada.">
+<meta name="theme-color" content="#12382E">
+<link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="legal-page">
+  <a class="legal-back" href="/">← Voltar à World Bites</a>
+
+  <header class="legal-head">
+    <span class="legal-eyebrow">Conta e dados</span>
+    <h1>Apagar a tua conta</h1>
+    <p class="legal-meta">Última atualização: 17 de novembro de 2026</p>
+  </header>
+
+  <nav class="legal-nav" aria-label="Documentos e ajuda">
+    <a href="/termos">Termos</a>
+    <a href="/privacidade">Privacidade</a>
+    <a href="/cookies">Cookies</a>
+    <a href="/suporte">Suporte</a>
+  </nav>
+
+  <section class="legal-highlight">
+    <h2>Em resumo</h2>
+    <ul>
+      <li>Podes apagar a conta em segundos na app: <strong>Perfil › Conta World Bites › Apagar conta</strong>.</li>
+      <li>Se já não tens a app instalada, usa o formulário desta página. Não precisas de palavra-passe.</li>
+      <li>Apagamos os dados da conta, as preferências, os favoritos, a lista de compras e os envios em análise.</li>
+      <li>As receitas já publicadas no catálogo ficam sem qualquer ligação à tua conta.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>1. Apagar na app (imediato)</h2>
+    <p>Na World Bites, abre <strong>Perfil</strong>, entra na tua conta e toca em <strong>Apagar conta</strong>. Confirmas e a conta é eliminada na hora: a sessão termina e os dados da conta são apagados dos nossos servidores. Não é preciso pedir nada por email.</p>
+    <p>Se apagaste a app ou mudaste de telemóvel, usa o formulário abaixo ou escreve para <a href="mailto:worldbitesco@gmail.com">worldbitesco@gmail.com</a>.</p>
+  </section>
+
+  <section>
+    <h2>2. Pedir a eliminação por esta página</h2>
+    <p>Indica o email com que criaste a conta. Registamos o pedido e tratamos da eliminação no prazo máximo de 30 dias; na prática é habitualmente muito mais rápido. Se o pedido for feito a partir de um email que não é o da conta, podemos pedir uma confirmação simples para evitar apagar a conta de outra pessoa.</p>
+
+    <form class="account-form" id="deleteForm" novalidate>
+      <label class="account-field">
+        <span>Email da conta</span>
+        <input type="email" id="deleteEmail" name="email" autocomplete="email" inputmode="email" placeholder="tu@exemplo.com" required maxlength="254">
+      </label>
+      <label class="account-field">
+        <span>Nota (opcional)</span>
+        <textarea id="deleteNote" name="note" rows="3" maxlength="1000" placeholder="Por exemplo: quero também retirar uma receita que enviei."></textarea>
+      </label>
+      <p class="account-hint">Não pedimos palavra-passe. Também não uses este formulário para pedir a conta de outra pessoa.</p>
+      <button type="submit" class="account-submit" id="deleteSubmit">Pedir eliminação da conta</button>
+      <p class="account-status" id="deleteStatus" role="status" aria-live="polite"></p>
+    </form>
+
+    <p class="account-alt">Preferes email? Escreve para <a href="mailto:worldbitesco@gmail.com?subject=Apagar%20conta%20World%20Bites">worldbitesco@gmail.com</a> com o assunto «Apagar conta World Bites».</p>
+  </section>
+
+  <section>
+    <h2>3. O que é apagado e o que fica</h2>
+    <table class="legal-table">
+      <thead><tr><th>Dados</th><th>O que acontece</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Dados">Conta, nome, email e palavra-passe</td><td data-label="O que acontece">Apagados. A palavra-passe nunca foi visível para nós.</td></tr>
+        <tr><td data-label="Dados">Restrições alimentares, zonas e preferências</td><td data-label="O que acontece">Apagadas dos servidores.</td></tr>
+        <tr><td data-label="Dados">Favoritos, lista de compras e plano de refeições</td><td data-label="O que acontece">Apagados dos servidores.</td></tr>
+        <tr><td data-label="Dados">Receitas e sugestões ainda em análise</td><td data-label="O que acontece">Apagadas.</td></tr>
+        <tr><td data-label="Dados">Receitas já publicadas no catálogo</td><td data-label="O que acontece">Ficam publicadas, sem nome, email nem ligação à conta. Podes pedir a retirada na nota do formulário.</td></tr>
+        <tr><td data-label="Dados">Registo de aceitação dos termos</td><td data-label="O que acontece">Apagado com a conta.</td></tr>
+        <tr><td data-label="Dados">Relatórios técnicos de erros</td><td data-label="O que acontece">Não estão associados à conta e expiram no prazo do serviço de monitorização.</td></tr>
+      </tbody>
+    </table>
+    <p>Mais detalhes na <a href="/privacidade">Política de Privacidade</a>, incluindo os teus direitos ao abrigo do RGPD e como reclamar junto da CNPD.</p>
+  </section>
+
+  <section>
+    <h2>4. Antes de apagares</h2>
+    <p>Se só queres recomeçar, podes simplesmente terminar sessão: as tuas escolhas ficam guardadas no dispositivo e a conta continua disponível. Se quiseres manter as receitas favoritas, copia-as ou exporta a lista de compras antes de apagar a conta.</p>
+  </section>
+
+  <footer class="legal-foot">
+    <a href="/">World Bites</a>
+    <span>·</span>
+    <a href="/termos">Termos</a>
+    <a href="/privacidade">Privacidade</a>
+    <a href="/cookies">Cookies</a>
+    <a href="/suporte">Suporte</a>
+  </footer>
+</main>
+<script src="auth-config.js"></script>
+<script src="apagar-conta.js"></script>
+</body>
+</html>

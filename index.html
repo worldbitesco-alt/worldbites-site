@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>World Bites · Receitas do mundo à tua medida</title>
+<meta name="description" content="Descobre receitas do mundo inteiro organizadas por zonas culinárias, filtradas pelas tuas alergias, intolerâncias e escolhas alimentares.">
+<meta name="theme-color" content="#12382E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#" data-view="home" aria-label="World Bites, ir para o início">
+      <span class="brand-mark" aria-hidden="true"><img class="brand-glyph" src="assets/logo-monogram.svg" alt="" width="30" height="30"></span>
+      <span class="brand-name">World Bites</span>
+    </a>
+    <button class="avatar" type="button" data-view="profile" aria-label="Abrir o perfil">
+      <img id="avatarPhoto" alt="" hidden>
+      <span id="avatarInitials">V</span>
+    </button>
+  </div>
+</header>
+
+<div class="shell">
+  <main id="main">
+
+    <section class="view" id="view-home">
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow-pill light"><span id="heroName">Viajante</span> · World Bites</span>
+          <h1>O que vais cozinhar <em>hoje?</em></h1>
+          <p class="hero-text">Receitas do mundo inteiro, filtradas pelas tuas restrições alimentares. Sem surpresas no prato.</p>
+          <button type="button" class="search-launch" data-open-search>
+            <svg class="search-launch-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+            <span>Pesquisar por prato, país ou ingrediente</span>
+            <span class="search-launch-go" aria-hidden="true">→</span>
+          </button>
+          <div class="hero-meta">
+            <div class="hero-flags" aria-hidden="true">
+              <img src="assets/flags/pt.png" alt="">
+              <img src="assets/flags/jp.png" alt="">
+              <img src="assets/flags/mx.png" alt="">
+              <img src="assets/flags/it.png" alt="">
+              <img src="assets/flags/in.png" alt="">
+            </div>
+            <span id="heroCatalogMeta">O mundo inteiro · 6 zonas</span>
+          </div>
+        </div>
+        <div class="hero-dish-strip" aria-hidden="true">
+          <span><img src="assets/img/paella.jpg" alt=""></span>
+          <span><img src="assets/img/ramen.jpg" alt=""></span>
+          <span><img src="assets/img/tacos.jpg" alt=""></span>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-plate hero-plate--main"><img src="assets/img/ramen.jpg" alt=""></div>
+          <div class="hero-plate hero-plate--sm1"><img src="assets/img/pastel-nata.jpg" alt=""></div>
+          <div class="hero-plate hero-plate--sm2"><img src="assets/img/tacos.jpg" alt=""></div>
+          <span class="hero-sticker">🌍</span>
+        </div>
+      </section>
+
+      <div class="compat-slot" id="compatBanner"></div>
+      <div class="quota-slot" id="dailyQuota"></div>
+      <div class="discover-slot" id="homeDiscover"></div>
+
+      <section class="block">
+        <div class="section-head">
+          <div>
+            <h2>Zonas culinárias</h2>
+            <p>Cinco zonas culinárias para viajar sem limites. Todos os países estão abertos.</p>
+          </div>
+        </div>
+        <div class="chip-rail" id="homeRegions" role="group" aria-label="Escolher zona culinária"></div>
+      </section>
+
+      <section class="block">
+        <div class="section-head">
+          <div>
+            <h2>Receitas para ti</h2>
+            <p>Filtradas pelas tuas restrições e pelas zonas que gostas.</p>
+          </div>
+        </div>
+        <div class="rail" id="homePicks"></div>
+      </section>
+
+      <section class="block">
+        <div class="section-head">
+          <div>
+            <h2>Populares no mundo</h2>
+            <p>Os pratos mais procurados de cada cozinha.</p>
+          </div>
+        </div>
+        <div class="rail" id="homePopular"></div>
+      </section>
+    </section>
+
+    <section class="view" id="view-explore" hidden>
+      <div class="page-head" id="exploreHead">
+        <span class="eyebrow-pill">Descobrir</span>
+        <h1>Explorar</h1>
+        <p>Escolhe uma zona culinária ou uma restrição. Não precisas das duas.</p>
+      </div>
+
+      <div class="quota-slot" id="dailyQuotaExplore"></div>
+
+      <div class="back-row" id="countryBackRow" hidden>
+        <button type="button" class="back-link" data-close-country>← Todos os países</button>
+      </div>
+
+      <div class="back-row" id="regionBackRow" hidden>
+        <button type="button" class="back-link" data-close-region>← Todas as zonas</button>
+      </div>
+
+      <div class="filter-panel">
+        <div class="filter-group">
+          <div class="filter-label-row">
+            <span class="filter-label">Restrição</span>
+            <button type="button" class="text-btn" data-explore-clear>Limpar filtros</button>
+          </div>
+          <div class="chip-rail" id="exploreTags" role="group" aria-label="Filtrar por restrição"></div>
+          <p class="filter-help">Podes escolher só uma zona, só uma restrição, ou as duas se quiseres.</p>
+        </div>
+        <div class="results-bar">
+          <span class="filter-hint" id="exploreHint"></span>
+        </div>
+      </div>
+
+      <div id="exploreFiltered" hidden></div>
+
+      <div id="exploreLanding">
+        <div class="section-head landing-head">
+          <div><h2>Zonas culinárias</h2><p>Escolhe uma zona para veres as receitas dessa cozinha.</p></div>
+        </div>
+        <div class="region-grid" id="exploreRegions"></div>
+        <div class="section-head landing-head landing-head--countries">
+          <div><h2>Países específicos</h2><p>Vai direto à cozinha de um país.</p></div>
+        </div>
+        <div class="country-grid" id="exploreCountries"></div>
+        <p class="note-line" id="exploreCountriesNote">Todas as zonas e países estão abertos. Sem limites.</p>
+      </div>
+
+      <div id="exploreCountry" hidden>
+        <div class="country-hero" id="countryHero"></div>
+        <div id="countryResults"></div>
+      </div>
+
+      <div id="exploreRegion" hidden>
+        <div class="region-hero" id="regionHero"></div>
+        <div id="regionResults"></div>
+      </div>
+    </section>
+
+    <section class="view" id="view-favorites" hidden>
+      <div class="page-head">
+        <span class="eyebrow-pill">Guardadas</span>
+        <h1>Favoritos</h1>
+        <p>As receitas que queres voltar a cozinhar, sempre à mão.</p>
+      </div>
+      <div id="favoritesBody"></div>
+    </section>
+
+    <section class="view" id="view-shopping" hidden>
+      <div class="page-head">
+        <span class="eyebrow-pill">Mercado</span>
+        <h1>Lista de compras</h1>
+        <p>Adiciona os ingredientes de uma receita e leva a lista contigo.</p>
+      </div>
+      <div id="shoppingBody"></div>
+    </section>
+
+    <section class="view" id="view-profile" hidden>
+      <div class="page-head">
+        <span class="eyebrow-pill">A tua conta</span>
+        <h1>Perfil</h1>
+        <p>As tuas restrições e preferências definem tudo o que vês na World Bites.</p>
+      </div>
+      <div id="profileBody"></div>
+    </section>
+
+  </main>
+</div>
+
+<nav class="tabbar" aria-label="Navegação principal">
+  <button class="tab is-active" type="button" data-view="home" aria-label="Início">
+    <span class="tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg></span>
+    <span class="tab-label">Início</span>
+  </button>
+  <button class="tab" type="button" data-view="explore" aria-label="Explorar">
+    <span class="tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.6 8.4-2.2 5.2-5.2 2.2 2.2-5.2z"/></svg></span>
+    <span class="tab-label">Explorar</span>
+  </button>
+  <button class="tab" type="button" data-view="favorites" aria-label="Favoritos">
+    <span class="tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 1 0-7.8 7.8l8.9 8.9 8.8-8.9a5.5 5.5 0 0 0 0-7.8Z"/></svg></span>
+    <span class="tab-label">Favoritos</span>
+  </button>
+  <button class="tab" type="button" data-view="shopping" aria-label="Lista de compras">
+    <span class="tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16l-1.4 9.5a2 2 0 0 1-2 1.5H7.4a2 2 0 0 1-2-1.5L4 9Z"/><path d="M8.5 9 11 4M15.5 9 13 4"/><path d="M9.5 14.5h5"/></svg></span>
+    <span class="tab-label">Lista</span>
+  </button>
+  <button class="tab" type="button" data-view="profile" aria-label="Perfil">
+    <span class="tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg></span>
+    <span class="tab-label">Perfil</span>
+  </button>
+</nav>
+
+<div class="search-screen" id="searchOverlay" hidden>
+  <div class="search-inner">
+    <div class="search-top">
+      <button class="round-btn" type="button" data-close-search aria-label="Fechar pesquisa">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      </button>
+      <span class="search-screen-title">Pesquisar receitas</span>
+      <span class="search-top-spacer"></span>
+    </div>
+    <div class="search-box search-box--big">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+      <input id="searchInput" type="search" placeholder="Prato, país ou ingrediente" autocomplete="off" aria-label="Pesquisar receitas">
+    </div>
+    <div class="search-suggestions" id="searchSuggestions"></div>
+    <div id="searchResults"></div>
+  </div>
+</div>
+
+<div class="admob-banner" id="adBanner" hidden aria-label="Anúncio">
+  <span class="admob-label">Anúncio</span>
+  <div class="admob-copy"><strong>Mesa Posta</strong><span>Panelas para todos os dias.</span></div>
+  <button type="button" class="admob-cta" data-ad-click>Ver oferta</button>
+</div>
+
+<div class="ad-overlay" id="adOverlay" hidden>
+  <div class="ad-card" role="dialog" aria-modal="true" aria-labelledby="adTitle">
+    <div id="adContent"></div>
+  </div>
+</div>
+
+<div class="detail" id="detailOverlay" hidden>
+  <div class="detail-sheet" id="detailSheet"></div>
+</div>
+
+<div class="onboarding" id="onboarding" hidden>
+  <div class="ob-inner" id="obInner"></div>
+</div>
+
+<div class="auth-screen" id="authScreen" hidden>
+  <div class="auth-screen-visual" aria-hidden="true">
+    <div class="auth-visual-brand">
+      <span class="brand-mark"><img src="assets/logo-monogram.svg" alt="" width="34" height="34"></span>
+      <span class="brand-name">World Bites</span>
+    </div>
+    <div class="auth-visual-copy">
+      <span class="eyebrow-pill light">Receitas para todos</span>
+      <h2>O mundo à mesa,<br><em>sem medo.</em></h2>
+      <p>Uma conta guarda as tuas restrições, favoritos e lista de compras — em qualquer dispositivo.</p>
+      <ul class="auth-perks">
+        <li><span aria-hidden="true">✓</span> Receitas filtradas pelas tuas restrições</li>
+        <li><span aria-hidden="true">✓</span> Alergénios à vista antes de cozinhares</li>
+        <li><span aria-hidden="true">✓</span> O teu mundo, sincronizado contigo</li>
+      </ul>
+    </div>
+    <div class="auth-visual-plate"><img src="assets/img/ramen.jpg" alt=""></div>
+  </div>
+  <div class="auth-screen-panel">
+    <button type="button" class="auth-screen-skip" data-auth-close>Agora não</button>
+    <div class="auth-screen-card" role="dialog" aria-modal="true" aria-labelledby="gateAuthTitle">
+      <div class="auth-screen-brand-mobile">
+        <span class="brand-mark"><img src="assets/logo-monogram.svg" alt="" width="30" height="30"></span>
+        <span class="brand-name">World Bites</span>
+      </div>
+      <span class="auth-eyebrow">Conta World Bites</span>
+      <h1 id="gateAuthTitle">Cria a tua conta</h1>
+      <p class="auth-subtitle" id="gateAuthSubtitle">Guarda as tuas preferências e leva a World Bites contigo.</p>
+      <label class="auth-consent" id="gateTermsBox">
+        <input type="checkbox" id="gateTerms">
+        <span>Li e aceito os <a href="/termos" target="_blank" rel="noopener">Termos e Condições</a> e a <a href="/privacidade" target="_blank" rel="noopener">Política de Privacidade</a>.</span>
+      </label>
+      <div class="auth-social">
+        <button type="button" class="auth-provider auth-google" data-auth-provider="google">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3Z"/><path fill="#34A853" d="M12 22c2.7 0 4.9-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.2H3.1v2.6A10 10 0 0 0 12 22Z"/><path fill="#FBBC05" d="M6.4 13.9a6 6 0 0 1 0-3.8V7.5H3.1a10 10 0 0 0 0 9l3.3-2.6Z"/><path fill="#EA4335" d="M12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.5l3.3 2.6C7.2 7.8 9.4 6 12 6Z"/></svg>
+          <span>Continuar com Google</span>
+        </button>
+        <button type="button" class="auth-provider auth-apple" data-auth-provider="apple">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.7 12.7c0-2.5 2-3.7 2.1-3.8-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.9-1.6 0-3.2 1-4 2.5-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3.1 2.4 1.2-.1 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.7-1-2.7-3.8ZM14.3 5.6c.7-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.7.7-1.2 1.9-1 3 1 .1 2.1-.5 2.8-1.4Z"/></svg>
+          <span>Continuar com Apple</span>
+        </button>
+      </div>
+      <div class="auth-divider"><span>ou com email</span></div>
+      <form id="gateAuthForm" novalidate>
+        <label class="auth-field" id="gateNameField"><span>Nome</span><input id="gateName" type="text" autocomplete="name" placeholder="Como te chamas?" maxlength="40"></label>
+        <label class="auth-field"><span>Email</span><input id="gateEmail" type="email" autocomplete="email" placeholder="tu@exemplo.com" maxlength="120"></label>
+        <label class="auth-field"><span>Palavra-passe</span><input id="gatePassword" type="password" autocomplete="new-password" placeholder="Mínimo 8 caracteres" maxlength="72"><small>Usa pelo menos 8 caracteres.</small></label>
+        <p class="auth-notice" id="gateAuthNotice" hidden></p>
+        <p class="auth-error" id="gateAuthError" hidden></p>
+        <button type="submit" class="btn btn-primary auth-submit" id="gateAuthSubmit">Criar conta com email</button>
+      </form>
+      <button type="button" class="auth-forgot" id="gateForgot" hidden>Esqueci-me da palavra-passe</button>
+      <p class="auth-switch" id="gateAuthSwitch">Já tens conta? <button type="button" data-auth-mode="login">Entrar</button></p>
+      <p class="auth-fineprint">Ao criares conta aceitas os <a href="/termos" target="_blank" rel="noopener">Termos e Condições</a> e a <a href="/privacidade" target="_blank" rel="noopener">Política de Privacidade</a>. Guardamos apenas o teu nome, email e preferências. Podes terminar sessão quando quiseres.</p>
+    </div>
+  </div>
+</div>
+
+<div class="auth-screen auth-screen--single" id="recoveryScreen" hidden>
+  <div class="auth-screen-panel">
+    <div class="auth-screen-card" role="dialog" aria-modal="true" aria-labelledby="recoveryTitle">
+      <div class="auth-screen-brand-mobile">
+        <span class="brand-mark"><img src="assets/logo-monogram.svg" alt="" width="30" height="30"></span>
+        <span class="brand-name">World Bites</span>
+      </div>
+      <span class="auth-eyebrow">Recuperar acesso</span>
+      <h1 id="recoveryTitle">Escolhe uma palavra-passe nova</h1>
+      <p class="auth-subtitle">Para a conta <strong id="recoveryEmail">a tua conta World Bites</strong>. Depois de guardares, ficas com a sessão iniciada neste dispositivo.</p>
+      <form id="recoveryForm" novalidate>
+        <label class="auth-field"><span>Palavra-passe nova</span><input id="recoveryPassword" type="password" autocomplete="new-password" placeholder="Mínimo 8 caracteres" maxlength="72"><small>Usa pelo menos 8 caracteres.</small></label>
+        <label class="auth-field"><span>Repete a palavra-passe nova</span><input id="recoveryPassword2" type="password" autocomplete="new-password" placeholder="Igual à de cima" maxlength="72"></label>
+        <p class="auth-error" id="recoveryError" hidden></p>
+        <p class="auth-notice" id="recoveryNotice" hidden></p>
+        <button type="submit" class="btn btn-primary auth-submit" id="recoverySubmit">Guardar palavra-passe</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><p style="padding:24px;text-align:center">A World Bites precisa de JavaScript ativo para funcionar.</p></noscript>
+
+<script src="data.js"></script>
+<script src="auth-config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/dist/umd/supabase.js" integrity="sha384-uteMfOloLDGt042uDz+xHGF3ym63/WQ6rFq7murQRG8Ih7QrXGEGNtWd8688sb4O" crossorigin="anonymous"></script>
+<script src="auth-supabase.js"></script>
+<script src="cloud-sync.js"></script>
+<script src="https://js-de.sentry-cdn.com/27bcf0b0e635cca39b2e6fa97a921317.min.js" crossorigin="anonymous"></script>
+<script src="sentry.js"></script>
+<script src="ads.js"></script>
+<script src="cloud-data.js"></script>
+</body>
+</html>
