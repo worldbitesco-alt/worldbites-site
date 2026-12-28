@@ -2,11 +2,6 @@ name: Sync staged files
 
 on:
   workflow_dispatch:
-    inputs:
-      base:
-        description: Source base URL
-        required: true
-        type: string
 
 permissions:
   contents: write
@@ -23,15 +18,19 @@ jobs:
 
       - name: Download staged files
         env:
-          BASE: ${{ inputs.base }}
+          BASE: https://wb-transfer-atsshh-preview.freebuff.site
         run: |
           set -euo pipefail
+          echo "Fetching $BASE/files.txt"
           curl -fsSL --retry 4 --retry-delay 2 "$BASE/files.txt" -o /tmp/files.txt
           n=0
           while IFS= read -r f; do
             [ -z "$f" ] && continue
             mkdir -p "$(dirname "$f")"
-            curl -fsSL --retry 4 --retry-delay 2 "$BASE/$f" -o "$f"
+            if ! curl -fsSL --retry 4 --retry-delay 2 "$BASE/$f" -o "$f"; then
+              echo "FAILED: $f"
+              exit 1
+            fi
             n=$((n+1))
           done < /tmp/files.txt
           echo "downloaded $n files"
