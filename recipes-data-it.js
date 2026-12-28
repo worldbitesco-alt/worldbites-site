@@ -69,7 +69,24 @@ WB_DATA.langs.it = {
 "rest":[["sem-gluten","🌾","Senza glutine"],["sem-lactose","🥛","Senza lattosio"],["sem-ovos","🥚","Senza uova"],["sem-frutos-secos","🥜","Senza frutta a guscio"],["sem-marisco","🦐","Senza crostacei"],["sem-soja","🫘","Senza soia"],["sem-peixe","🐟","Senza pesce"],["vegetariano","🥕","Vegetariano"],["vegano","🌿","Vegano"],["low-carb","🥑","Low carb"],["diabetes","🩸","Diabete"],["fit","🥗","Fit"]],
 "order":["carbonara","bacalhau-natas","paella","pad-thai","feijoada","pao-queijo","ratatouille","hamburguer","curry-frango","sushi","tiramisu","pastel-nata"],
 "recipes":{
-"carbonara":{"cc":"it","reg":"mediterranean","min":25,"srv":4,"tags":["sem-frutos-secos","sem-marisco","sem-soja"],"adapt":["sem-gluten","sem-lactose","sem-ovos","vegetariano","vegano","low-carb","diabetes"],"t":"Carbonara","d":"Senza panna e senza fretta: uova, formaggio e guanciale che si trasformano in una salsa vellutata.","co":"Italia","rg":"Mediterraneo","lv":"Medio","legacy":1},
+"carbonara":{
+"cc":"it",
+"reg":"mediterranean",
+"min":25,
+"srv":4,
+"tags":["sem-frutos-secos","sem-marisco","sem-soja"],
+"adapt":["sem-gluten","sem-lactose","sem-ovos","vegetariano","vegano","low-carb","diabetes"],
+"t":"Carbonara",
+"d":"Senza panna e senza fretta: uova, formaggio e guanciale che si trasformano in una salsa vellutata.",
+"co":"Italia",
+"rg":"Mediterraneo",
+"lv":"Medio",
+"nut":[650,68,26,3,380],
+"ing":[["400 g","di spaghetti"],["150 g","di guanciale"],["3","tuorli + 1 uovo"],["80 g","di pecorino grattugiato"],["q.b.","pepe nero"]],
+"st":["Cuoci gli spaghetti in acqua salata finché non saranno al spicchio. Tieni da parte una tazza dell'acqua di cottura.","Taglia il guanciale a strisce e fallo rosolare in una padella senza olio d'oliva, finché non diventa croccante.","Sbatti i tuorli, l'uovo intero e il pecorino con abbondante pepe.","Aggiungi gli spaghetti al guanciale, fuori dal fuoco, e incorporali alla crema di uova.","Aggiungere poco alla volta l'acqua di cottura finché la salsa non diventa lucida. Servire immediatamente."],
+"tip":"Non cuocere mai l'uovo: il calore della pasta e dell'acqua di cottura è sufficiente.",
+"sw":{"sem-gluten":[[0,"spaghetti","pasta senza glutine"]],"sem-lactose":[[3,"pecorino grattugiato","versione senza lattosio (o vegetale)"]],"sem-ovos":[[2,"tuorli + 1 uovo","1 cucchiaio di semi di lino macinati + 3 d'acqua (per uovo)"]],"vegetariano":[[1,"guanciale","alternativa vegetale (tofu affumicato o funghi)"]],"vegano":[[1,"guanciale","alternativa vegetale (tofu affumicato o funghi)"],[2,"tuorli + 1 uovo","lino macinato + acqua o aquafaba"],[3,"pecorino grattugiato","versione vegetale"]],"low-carb":[[0,"spaghetti","pasta di zucchine"]],"diabetes":[[0,"spaghetti","pasta integrale, porzione più piccola"]]}
+},
 "bacalhau-natas":{
 "cc":"pt",
 "reg":"mediterranean",
@@ -106,7 +123,24 @@ WB_DATA.langs.it = {
 "tip":"Non mescolare il riso dopo aver aggiunto il brodo: è così che si forma la crosticina dorata sul fondo.",
 "sw":{"sem-marisco":[[1,"gamberetti","funghi saltati o pollo"],[2,"cozze","ceci o funghi"],[3,"calamari","funghi king oyster o pollo"]],"sem-peixe":[[8,"brodo di pesce","brodo vegetale"]],"vegetariano":[[1,"gamberetti","tofu o ceci"],[2,"cozze","tofu o ceci"],[3,"calamari","tofu o ceci"],[8,"brodo di pesce","tofu o ceci"]],"vegano":[[1,"gamberetti","tofu o ceci"],[2,"cozze","tofu o ceci"],[3,"calamari","tofu o ceci"],[8,"brodo di pesce","tofu o ceci"]],"low-carb":[[0,"riso \"bomba\"","riso di cavolfiore"]],"diabetes":[[0,"riso \"bomba\"","riso integrale, porzione più piccola"]]}
 },
-"pad-thai":{"cc":"th","reg":"south-asia","min":30,"srv":4,"tags":["sem-gluten","sem-lactose"],"adapt":["sem-ovos","sem-marisco","sem-soja","sem-peixe","vegetariano","vegano","low-carb","diabetes"],"t":"Pad Thai con gamberetti","d":"Spaghetti di riso, gamberetti e arachidi con salsa di pesce e limone: dolce, salato e acidulo allo stesso tempo.","co":"Thailandia","rg":"Asia meridionale e sud-orientale","lv":"Medio","legacy":1},
+"pad-thai":{
+"cc":"th",
+"reg":"south-asia",
+"min":30,
+"srv":4,
+"tags":["sem-gluten","sem-lactose"],
+"adapt":["sem-ovos","sem-marisco","sem-soja","sem-peixe","vegetariano","vegano","low-carb","diabetes"],
+"t":"Pad Thai con gamberetti",
+"d":"Spaghetti di riso, gamberetti e arachidi con salsa di pesce e limone: dolce, salato e acidulo allo stesso tempo.",
+"co":"Thailandia",
+"rg":"Asia meridionale e sud-orientale",
+"lv":"Medio",
+"nut":[560,62,24,4,400],
+"ing":[["250 g","di spaghetti di riso"],["300 g","di gamberetti sgusciati"],["2","uova"],["100 g","di germogli di soia"],["3 cucchiai","di salsa di pesce"],["2 cucchiai","di zucchero di palma"],["3 cucchiai","di arachidi tostate"],["1","limone"],["2 spicchi","d'aglio"],["2 cucchiai","di olio"]],
+"st":["Metti i noodles in ammollo in acqua calda seguendo le istruzioni riportate sulla confezione, quindi scolali.","Rosolare i gamberetti nell'olio caldo per 2 minuti e metterli da parte.","Nello stesso wok, fai soffriggere l'aglio, aggiungi le uova e mescola finché non saranno cotte.","Aggiungi gli spaghetti, la salsa di pesce e lo zucchero e mescola per 2 minuti.","Aggiungi i gamberetti e i germogli, servi con arachidi tritate e spicchi di limone."],
+"tip":"Prepara tutti gli ingredienti prima di accendere il fuoco: il pad thai si cucina in pochi minuti.",
+"sw":{"sem-ovos":[[2,"uova","1 cucchiaio di semi di lino macinati + 3 d'acqua (per uovo)"]],"sem-marisco":[[1,"gamberetti sgusciati","funghi saltati o pollo"]],"sem-soja":[[3,"germogli di soia","germogli di fagiolo mungo"]],"sem-peixe":[[4,"salsa di pesce","salsa di soia + succo di lime"]],"vegetariano":[[1,"gamberetti sgusciati","tofu o ceci"],[4,"salsa di pesce","tofu o ceci"]],"vegano":[[1,"gamberetti sgusciati","tofu o ceci"],[2,"uova","lino macinato + acqua o aquafaba"],[4,"salsa di pesce","tofu o ceci"]],"low-carb":[[0,"spaghetti di riso","noodles di zucchine"],[5,"zucchero di palma","eritritolo"]],"diabetes":[[0,"spaghetti di riso","riso integrale, porzione più piccola"],[5,"zucchero di palma","versione senza zucchero (eritritolo)"]]}
+},
 "feijoada":{
 "cc":"br",
 "reg":"americas",
@@ -216,6 +250,23 @@ WB_DATA.langs.it = {
 "tip":"Inzuppa il biscotto per un secondo da ciascun lato: se è troppo bagnato, il tiramisù si sfalda.",
 "sw":{"sem-gluten":[[0,"savoiardi","biscotti senza glutine"]],"sem-lactose":[[1,"mascarpone","panna vegetale da montare"]],"sem-ovos":[[2,"uova","1 cucchiaio di semi di lino macinati + 3 d'acqua (per uovo)"]],"vegano":[[1,"mascarpone","panna vegetale da montare"],[2,"uova","lino macinato + acqua o aquafaba"]],"low-carb":[[3,"zucchero","eritritolo"]],"diabetes":[[3,"zucchero","versione senza zucchero (eritritolo)"]]}
 },
-"pastel-nata":{"cc":"pt","reg":"mediterranean","min":70,"srv":12,"tags":["vegetariano","sem-frutos-secos","sem-marisco","sem-soja"],"adapt":["sem-gluten","sem-lactose","sem-ovos","vegano","low-carb","diabetes"],"t":"Pastella alla crema","d":"Foglia friabile, crema alla vaniglia e un pizzico di cannella: la pasticceria portoghese in miniatura.","co":"Portogallo","rg":"Mediterraneo","lv":"Difficile","legacy":1}
+"pastel-nata":{
+"cc":"pt",
+"reg":"mediterranean",
+"min":70,
+"srv":12,
+"tags":["vegetariano","sem-frutos-secos","sem-marisco","sem-soja"],
+"adapt":["sem-gluten","sem-lactose","sem-ovos","vegano","low-carb","diabetes"],
+"t":"Pastella alla crema",
+"d":"Foglia friabile, crema alla vaniglia e un pizzico di cannella: la pasticceria portoghese in miniatura.",
+"co":"Portogallo",
+"rg":"Mediterraneo",
+"lv":"Difficile",
+"nut":[210,24,4,1,65],
+"ing":[["1","pasta sfoglia (320 g)"],["200 ml","di latte"],["200 ml","di panna"],["150 g","di zucchero"],["3","tuorli"],["20 g","di farina"],["1","stecca di cannella"],["1","scorza di limone"],["q.b.","cannella in polvere"]],
+"st":["Preriscaldare il forno a 250 °C. Portare a ebollizione il latte, la panna, lo zucchero, la cannella e la scorza di limone.","Sbatti i tuorli con la farina e aggiungi il latte caldo a poco a poco, senza smettere di mescolare.","Rimetti sul fuoco, a bagnomaria, finché la crema non si addensa. Lascia raffreddare.","Taglia la pasta sfoglia a dischi e foderaci gli stampini per muffin, premendo bene sui bordi.","Riempire ogni stampino con la crema e cuocere in forno per 12-15 minuti, finché non si formeranno delle macchie scure.","Servirli tiepidi, spolverati di cannella."],
+"tip":"Il forno ben caldo è il segreto per ottenere una superficie dorata e una crema ancora tremolante.",
+"sw":{"sem-gluten":[[0,"pasta sfoglia (320 g)","pasta sfoglia senza glutine"],[5,"farina","farina senza glutine (riso + mais)"]],"sem-lactose":[[1,"latte","bevanda vegetale (avena, soia o cocco)"],[2,"panna","panna vegetale (o di cocco)"]],"sem-ovos":[[4,"tuorli","1 cucchiaio di semi di lino macinati + 3 d'acqua (per uovo)"]],"vegano":[[1,"latte","bevanda vegetale"],[2,"panna","panna vegetale"],[4,"tuorli","lino macinato + acqua o aquafaba"]],"low-carb":[[0,"pasta sfoglia (320 g)","pasta low-carb alle mandorle"],[3,"zucchero","eritritolo"],[5,"farina","farina di mandorle o di cocco"]],"diabetes":[[0,"pasta sfoglia (320 g)","pasta integrale, porzione più piccola"],[3,"zucchero","versione senza zucchero (eritritolo)"],[5,"farina","farina integrale"]]}
+}
 }
 };

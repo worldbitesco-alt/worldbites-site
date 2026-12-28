@@ -69,7 +69,24 @@ WB_DATA.langs.es = {
 "rest":[["sem-gluten","🌾","Sin gluten"],["sem-lactose","🥛","Sin lactosa"],["sem-ovos","🥚","Sin huevos"],["sem-frutos-secos","🥜","Sin frutos secos"],["sem-marisco","🦐","Sin marisco"],["sem-soja","🫘","Sin soja"],["sem-peixe","🐟","Sin pescado"],["vegetariano","🥕","Vegetariano"],["vegano","🌿","Vegano"],["low-carb","🥑","Low carb"],["diabetes","🩸","Diabetes"],["fit","🥗","Fit"]],
 "order":["carbonara","bacalhau-natas","paella","pad-thai","feijoada","pao-queijo","ratatouille","hamburguer","curry-frango","sushi","tiramisu","pastel-nata"],
 "recipes":{
-"carbonara":{"cc":"it","reg":"mediterranean","min":25,"srv":4,"tags":["sem-frutos-secos","sem-marisco","sem-soja"],"adapt":["sem-gluten","sem-lactose","sem-ovos","vegetariano","vegano","low-carb","diabetes"],"t":"Carbonara","d":"Sin nata y sin prisas: huevos, queso y guanciale que se transforman en una salsa aterciopelada.","co":"Italia","rg":"Mediterráneo","lv":"Medio","legacy":1},
+"carbonara":{
+"cc":"it",
+"reg":"mediterranean",
+"min":25,
+"srv":4,
+"tags":["sem-frutos-secos","sem-marisco","sem-soja"],
+"adapt":["sem-gluten","sem-lactose","sem-ovos","vegetariano","vegano","low-carb","diabetes"],
+"t":"Carbonara",
+"d":"Sin nata y sin prisas: huevos, queso y guanciale que se transforman en una salsa aterciopelada.",
+"co":"Italia",
+"rg":"Mediterráneo",
+"lv":"Medio",
+"nut":[650,68,26,3,380],
+"ing":[["400 g","de espaguetis"],["150 g","de guanciale"],["3","yemas + 1 huevo"],["80 g","de pecorino rallado"],["al gusto","pimienta negra"]],
+"st":["Cuece los espaguetis en agua con sal hasta que estén al diente. Reserva una taza del agua de cocción.","Corta el guanciale en tiras y dóralo en una sartén sin aceite, hasta que quede crujiente.","Bate las yemas, el huevo entero y el pecorino con bastante pimienta.","Añade los espaguetis al guanciale, fuera del fuego, y mézclalos con la crema de huevos.","Añade poco a poco el agua de cocción hasta que la salsa adquiera un aspecto brillante. Sírvela inmediatamente."],
+"tip":"Nunca dejes que el huevo se cocine: el calor de la masa y del agua de cocción es suficiente.",
+"sw":{"sem-gluten":[[0,"espaguetis","pasta sin gluten"]],"sem-lactose":[[3,"pecorino rallado","versión sin lactosa (o vegetal)"]],"sem-ovos":[[2,"yemas + 1 huevo","1 cda de lino molido + 3 de agua (por huevo)"]],"vegetariano":[[1,"guanciale","alternativa vegetal (tofu ahumado o champiñones)"]],"vegano":[[1,"guanciale","alternativa vegetal (tofu ahumado o champiñones)"],[2,"yemas + 1 huevo","lino molido + agua o aquafaba"],[3,"pecorino rallado","versión vegetal"]],"low-carb":[[0,"espaguetis","pasta de calabacín"]],"diabetes":[[0,"espaguetis","pasta integral, en porción menor"]]}
+},
 "bacalhau-natas":{
 "cc":"pt",
 "reg":"mediterranean",
@@ -106,7 +123,24 @@ WB_DATA.langs.es = {
 "tip":"No remuevas el arroz después de añadir el caldo: así es como se forma la costra dorada en el fondo.",
 "sw":{"sem-marisco":[[1,"gambas","champiñones salteados o pollo"],[2,"mejillones","garbanzos o champiñones"],[3,"calamares","setas king oyster o pollo"]],"sem-peixe":[[8,"caldo de pescado","caldo de verduras"]],"vegetariano":[[1,"gambas","tofu o garbanzos"],[2,"mejillones","tofu o garbanzos"],[3,"calamares","tofu o garbanzos"],[8,"caldo de pescado","tofu o garbanzos"]],"vegano":[[1,"gambas","tofu o garbanzos"],[2,"mejillones","tofu o garbanzos"],[3,"calamares","tofu o garbanzos"],[8,"caldo de pescado","tofu o garbanzos"]],"low-carb":[[0,"arroz «bomba»","arroz de coliflor"]],"diabetes":[[0,"arroz «bomba»","arroz integral, en porción menor"]]}
 },
-"pad-thai":{"cc":"th","reg":"south-asia","min":30,"srv":4,"tags":["sem-gluten","sem-lactose"],"adapt":["sem-ovos","sem-marisco","sem-soja","sem-peixe","vegetariano","vegano","low-carb","diabetes"],"t":"Pad Thai de gambas","d":"Fideos de arroz con gambas y cacahuetes, con salsa de pescado y limón: dulce, salado y ácido a la vez.","co":"Tailandia","rg":"Sur y Sudeste Asiático","lv":"Medio","legacy":1},
+"pad-thai":{
+"cc":"th",
+"reg":"south-asia",
+"min":30,
+"srv":4,
+"tags":["sem-gluten","sem-lactose"],
+"adapt":["sem-ovos","sem-marisco","sem-soja","sem-peixe","vegetariano","vegano","low-carb","diabetes"],
+"t":"Pad Thai de gambas",
+"d":"Fideos de arroz con gambas y cacahuetes, con salsa de pescado y limón: dulce, salado y ácido a la vez.",
+"co":"Tailandia",
+"rg":"Sur y Sudeste Asiático",
+"lv":"Medio",
+"nut":[560,62,24,4,400],
+"ing":[["250 g","de fideos de arroz"],["300 g","de gambas peladas"],["2","huevos"],["100 g","de brotes de soja"],["3 cda","de salsa de pescado"],["2 cda","de azúcar de palma"],["3 cda","de cacahuetes tostados"],["1","limón"],["2 dientes","de ajo"],["2 cda","de aceite"]],
+"st":["Remoja los fideos en agua caliente siguiendo las instrucciones del envase y escúrrelos.","Saltea las gambas en aceite caliente durante 2 minutos y resérvalas.","En el mismo wok, rehoga el ajo, añade los huevos y remueve hasta que estén hechos.","Añade los fideos, la salsa de pescado y el azúcar, y remueve durante 2 minutos.","Mezcla las gambas y los brotes, y sírvelo con cacahuetes picados y gajos de limón."],
+"tip":"Prepara todos los ingredientes antes de encender el fuego: el pad thai se cocina en cuestión de minutos.",
+"sw":{"sem-ovos":[[2,"huevos","1 cda de lino molido + 3 de agua (por huevo)"]],"sem-marisco":[[1,"gambas peladas","champiñones salteados o pollo"]],"sem-soja":[[3,"brotes de soja","brotes de judía mungo"]],"sem-peixe":[[4,"salsa de pescado","salsa de soja + zumo de lima"]],"vegetariano":[[1,"gambas peladas","tofu o garbanzos"],[4,"salsa de pescado","tofu o garbanzos"]],"vegano":[[1,"gambas peladas","tofu o garbanzos"],[2,"huevos","lino molido + agua o aquafaba"],[4,"salsa de pescado","tofu o garbanzos"]],"low-carb":[[0,"fideos de arroz","fideos de calabacín"],[5,"azúcar de palma","eritritol"]],"diabetes":[[0,"fideos de arroz","arroz integral, en porción menor"],[5,"azúcar de palma","versión sin azúcar (eritritol)"]]}
+},
 "feijoada":{
 "cc":"br",
 "reg":"americas",
@@ -216,6 +250,23 @@ WB_DATA.langs.es = {
 "tip":"Moja la galleta un segundo por cada lado: si se empapa demasiado, el tiramisú se deshace.",
 "sw":{"sem-gluten":[[0,"savoiardi","galletas sin gluten"]],"sem-lactose":[[1,"mascarpone","crema vegetal para montar"]],"sem-ovos":[[2,"huevos","1 cda de lino molido + 3 de agua (por huevo)"]],"vegano":[[1,"mascarpone","crema vegetal para montar"],[2,"huevos","lino molido + agua o aquafaba"]],"low-carb":[[3,"azúcar","eritritol"]],"diabetes":[[3,"azúcar","versión sin azúcar (eritritol)"]]}
 },
-"pastel-nata":{"cc":"pt","reg":"mediterranean","min":70,"srv":12,"tags":["vegetariano","sem-frutos-secos","sem-marisco","sem-soja"],"adapt":["sem-gluten","sem-lactose","sem-ovos","vegano","low-carb","diabetes"],"t":"Pastel de nata","d":"Hoja hojaldrada, crema de vainilla y un toque de canela: la repostería portuguesa en miniatura.","co":"Portugal","rg":"Mediterráneo","lv":"Difícil","legacy":1}
+"pastel-nata":{
+"cc":"pt",
+"reg":"mediterranean",
+"min":70,
+"srv":12,
+"tags":["vegetariano","sem-frutos-secos","sem-marisco","sem-soja"],
+"adapt":["sem-gluten","sem-lactose","sem-ovos","vegano","low-carb","diabetes"],
+"t":"Pastel de nata",
+"d":"Hoja hojaldrada, crema de vainilla y un toque de canela: la repostería portuguesa en miniatura.",
+"co":"Portugal",
+"rg":"Mediterráneo",
+"lv":"Difícil",
+"nut":[210,24,4,1,65],
+"ing":[["1","masa hojaldrada (320 g)"],["200 ml","de leche"],["200 ml","de nata"],["150 g","de azúcar"],["3","yemas"],["20 g","de harina"],["1","rama de canela"],["1","cáscara de limón"],["al gusto","canela en polvo"]],
+"st":["Precalienta el horno a 250 °C. Pon a hervir la leche, la nata, el azúcar, la canela y la cáscara de limón.","Bate las yemas con la harina y añade la leche caliente poco a poco, sin dejar de remover.","Vuelve a ponerlo al fuego, al baño María, hasta que la crema espese. Déjalo enfriar.","Corta el hojaldre en discos y forra los moldes para magdalenas, presionando bien los bordes.","Rellena cada molde con la crema y hornéalos entre 12 y 15 minutos, hasta que se doren.","Sírvelos templados, espolvoreados con canela."],
+"tip":"El horno bien caliente es el secreto para conseguir una superficie dorada y una crema que aún esté ligeramente temblorosa.",
+"sw":{"sem-gluten":[[0,"masa hojaldrada (320 g)","masa de hojaldre sin gluten"],[5,"harina","harina sin gluten (arroz + maíz)"]],"sem-lactose":[[1,"leche","bebida vegetal (avena, soja o coco)"],[2,"nata","nata vegetal (o de coco)"]],"sem-ovos":[[4,"yemas","1 cda de lino molido + 3 de agua (por huevo)"]],"vegano":[[1,"leche","bebida vegetal"],[2,"nata","nata vegetal"],[4,"yemas","lino molido + agua o aquafaba"]],"low-carb":[[0,"masa hojaldrada (320 g)","masa low-carb de almendra"],[3,"azúcar","eritritol"],[5,"harina","harina de almendra o de coco"]],"diabetes":[[0,"masa hojaldrada (320 g)","pasta integral, en porción menor"],[3,"azúcar","versión sin azúcar (eritritol)"],[5,"harina","harina integral"]]}
+}
 }
 };

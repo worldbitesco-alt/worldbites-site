@@ -69,7 +69,24 @@ WB_DATA.langs.fr = {
 "rest":[["sem-gluten","🌾","Sans gluten"],["sem-lactose","🥛","Sans lactose"],["sem-ovos","🥚","Sans œufs"],["sem-frutos-secos","🥜","Sans fruits à coque"],["sem-marisco","🦐","Sans fruits de mer"],["sem-soja","🫘","Sans soja"],["sem-peixe","🐟","Sans poisson"],["vegetariano","🥕","Végétarien"],["vegano","🌿","Végétalien"],["low-carb","🥑","Low carb"],["diabetes","🩸","Diabète"],["fit","🥗","Fit"]],
 "order":["carbonara","bacalhau-natas","paella","pad-thai","feijoada","pao-queijo","ratatouille","hamburguer","curry-frango","sushi","tiramisu","pastel-nata"],
 "recipes":{
-"carbonara":{"cc":"it","reg":"mediterranean","min":25,"srv":4,"tags":["sem-frutos-secos","sem-marisco","sem-soja"],"adapt":["sem-gluten","sem-lactose","sem-ovos","vegetariano","vegano","low-carb","diabetes"],"t":"Carbonara","d":"Sans crème et sans précipitation : des œufs, du fromage et du guanciale qui se transforment en une sauce onctueuse.","co":"Italie","rg":"Méditerranée","lv":"Moyen","legacy":1},
+"carbonara":{
+"cc":"it",
+"reg":"mediterranean",
+"min":25,
+"srv":4,
+"tags":["sem-frutos-secos","sem-marisco","sem-soja"],
+"adapt":["sem-gluten","sem-lactose","sem-ovos","vegetariano","vegano","low-carb","diabetes"],
+"t":"Carbonara",
+"d":"Sans crème et sans précipitation : des œufs, du fromage et du guanciale qui se transforment en une sauce onctueuse.",
+"co":"Italie",
+"rg":"Méditerranée",
+"lv":"Moyen",
+"nut":[650,68,26,3,380],
+"ing":[["400 g","de spaghettis"],["150 g","de guanciale"],["3","jaunes d'œufs + 1 œuf"],["80 g","de pecorino râpé"],["au goût","poivre noir"]],
+"st":["Faites cuire les spaghettis dans de l'eau salée jusqu'à ce qu'ils soient al gousse. Réservez une tasse d'eau de cuisson.","Coupez le guanciale en lanières et faites-le dorer dans une poêle sans huile d'olive, jusqu'à ce qu'il soit croustillant.","Bats les jaunes d'œufs, l'œuf entier et le pecorino avec beaucoup de poivre.","Ajoutez les spaghettis au guanciale, hors du feu, puis incorporez la crème d'œufs.","Ajoutez petit à petit l'eau de cuisson jusqu'à ce que la sauce devienne brillante. Servez immédiatement."],
+"tip":"Ne laissez jamais l'œuf cuire : la chaleur de la pâte et de l'eau de cuisson suffit.",
+"sw":{"sem-gluten":[[0,"spaghettis","pâtes sans gluten"]],"sem-lactose":[[3,"pecorino râpé","version sans lactose (ou végétale)"]],"sem-ovos":[[2,"jaunes d'œufs + 1 œuf","1 c. à soupe de lin moulu + 3 d'eau (par œuf)"]],"vegetariano":[[1,"guanciale","alternative végétale (tofu fumé ou champignons)"]],"vegano":[[1,"guanciale","alternative végétale (tofu fumé ou champignons)"],[2,"jaunes d'œufs + 1 œuf","lin moulu + eau ou aquafaba"],[3,"pecorino râpé","version végétale"]],"low-carb":[[0,"spaghettis","pâtes de courgette"]],"diabetes":[[0,"spaghettis","pâtes complètes, portion plus petite"]]}
+},
 "bacalhau-natas":{
 "cc":"pt",
 "reg":"mediterranean",
@@ -106,7 +123,24 @@ WB_DATA.langs.fr = {
 "tip":"Ne remuez pas le riz après avoir versé le bouillon : c'est ainsi que se forme la croûte dorée au fond.",
 "sw":{"sem-marisco":[[1,"crevettes","champignons sautés ou poulet"],[2,"moules","pois chiches ou champignons"],[3,"calamars","pleurotes éryngii ou poulet"]],"sem-peixe":[[8,"bouillon de poisson","bouillon de légumes"]],"vegetariano":[[1,"crevettes","tofu ou pois chiches"],[2,"moules","tofu ou pois chiches"],[3,"calamars","tofu ou pois chiches"],[8,"bouillon de poisson","tofu ou pois chiches"]],"vegano":[[1,"crevettes","tofu ou pois chiches"],[2,"moules","tofu ou pois chiches"],[3,"calamars","tofu ou pois chiches"],[8,"bouillon de poisson","tofu ou pois chiches"]],"low-carb":[[0,"riz « bomba »","riz de chou-fleur"]],"diabetes":[[0,"riz « bomba »","riz complet, portion plus petite"]]}
 },
-"pad-thai":{"cc":"th","reg":"south-asia","min":30,"srv":4,"tags":["sem-gluten","sem-lactose"],"adapt":["sem-ovos","sem-marisco","sem-soja","sem-peixe","vegetariano","vegano","low-carb","diabetes"],"t":"Pad thaï aux crevettes","d":"Nouilles de riz, crevettes et cacahuètes, accompagnées d'une sauce au poisson et au citron : à la fois sucré, salé et acidulé.","co":"Thaïlande","rg":"Asie du Sud et du Sud-Est","lv":"Moyen","legacy":1},
+"pad-thai":{
+"cc":"th",
+"reg":"south-asia",
+"min":30,
+"srv":4,
+"tags":["sem-gluten","sem-lactose"],
+"adapt":["sem-ovos","sem-marisco","sem-soja","sem-peixe","vegetariano","vegano","low-carb","diabetes"],
+"t":"Pad thaï aux crevettes",
+"d":"Nouilles de riz, crevettes et cacahuètes, accompagnées d'une sauce au poisson et au citron : à la fois sucré, salé et acidulé.",
+"co":"Thaïlande",
+"rg":"Asie du Sud et du Sud-Est",
+"lv":"Moyen",
+"nut":[560,62,24,4,400],
+"ing":[["250 g","de nouilles de riz"],["300 g","de crevettes décortiquées"],["2","œufs"],["100 g","de pousses de soja"],["3 c. à s.","de sauce de poisson"],["2 c. à s.","de sucre de palme"],["3 c. à s.","de cacahuètes grillées"],["1","citron"],["2 gousses","d'ail"],["2 c. à s.","d'huile"]],
+"st":["Faites tremper les nouilles dans de l'eau chaude en suivant les instructions figurant sur l'emballage, puis égouttez-les.","Faites revenir les crevettes dans l'huile chaude pendant 2 minutes, puis réservez-les.","Dans le même wok, faites revenir l'ail, ajoutez les œufs et remuez jusqu'à ce qu'ils soient cuits.","Ajoutez les nouilles, la sauce de poisson et le sucre, puis mélangez pendant 2 minutes.","Ajoutez les crevettes et les pousses, puis servez avec des cacahuètes hachées et des quartiers de citron."],
+"tip":"Préparez tous les ingrédients avant d'allumer le feu : le pad thaï se cuisine en quelques minutes.",
+"sw":{"sem-ovos":[[2,"œufs","1 c. à soupe de lin moulu + 3 d'eau (par œuf)"]],"sem-marisco":[[1,"crevettes décortiquées","champignons sautés ou poulet"]],"sem-soja":[[3,"pousses de soja","pousses de haricot mungo"]],"sem-peixe":[[4,"sauce de poisson","sauce soja + jus de citron vert"]],"vegetariano":[[1,"crevettes décortiquées","tofu ou pois chiches"],[4,"sauce de poisson","tofu ou pois chiches"]],"vegano":[[1,"crevettes décortiquées","tofu ou pois chiches"],[2,"œufs","lin moulu + eau ou aquafaba"],[4,"sauce de poisson","tofu ou pois chiches"]],"low-carb":[[0,"nouilles de riz","nouilles de courgette"],[5,"sucre de palme","érythritol"]],"diabetes":[[0,"nouilles de riz","riz complet, portion plus petite"],[5,"sucre de palme","version sans sucre (érythritol)"]]}
+},
 "feijoada":{
 "cc":"br",
 "reg":"americas",
@@ -216,6 +250,23 @@ WB_DATA.langs.fr = {
 "tip":"Trempez le biscuit une seconde de chaque côté : s'il est trop imbibé, le tiramisu s'effrite.",
 "sw":{"sem-gluten":[[0,"savoiardi","biscuits sans gluten"]],"sem-lactose":[[1,"mascarpone","crème végétale à fouetter"]],"sem-ovos":[[2,"œufs","1 c. à soupe de lin moulu + 3 d'eau (par œuf)"]],"vegano":[[1,"mascarpone","crème végétale à fouetter"],[2,"œufs","lin moulu + eau ou aquafaba"]],"low-carb":[[3,"sucre","érythritol"]],"diabetes":[[3,"sucre","version sans sucre (érythritol)"]]}
 },
-"pastel-nata":{"cc":"pt","reg":"mediterranean","min":70,"srv":12,"tags":["vegetariano","sem-frutos-secos","sem-marisco","sem-soja"],"adapt":["sem-gluten","sem-lactose","sem-ovos","vegano","low-carb","diabetes"],"t":"Tarte à la crème","d":"Une pâte feuilletée croustillante, de la crème à la vanille et une pointe de cannelle : la pâtisserie portugaise en miniature.","co":"Portugal","rg":"Méditerranée","lv":"Difficile","legacy":1}
+"pastel-nata":{
+"cc":"pt",
+"reg":"mediterranean",
+"min":70,
+"srv":12,
+"tags":["vegetariano","sem-frutos-secos","sem-marisco","sem-soja"],
+"adapt":["sem-gluten","sem-lactose","sem-ovos","vegano","low-carb","diabetes"],
+"t":"Tarte à la crème",
+"d":"Une pâte feuilletée croustillante, de la crème à la vanille et une pointe de cannelle : la pâtisserie portugaise en miniature.",
+"co":"Portugal",
+"rg":"Méditerranée",
+"lv":"Difficile",
+"nut":[210,24,4,1,65],
+"ing":[["1","pâte feuilletée (320 g)"],["200 ml","de lait"],["200 ml","de crème"],["150 g","de sucre"],["3","jaunes d'œufs"],["20 g","de farine"],["1","bâton de cannelle"],["1","zeste de citron"],["au goût","cannelle en poudre"]],
+"st":["Préchauffez le four à 250 °C. Portez à ébullition le lait, la crème, le sucre, la cannelle et le zeste de citron.","Battez les jaunes d'œufs avec la farine, puis ajoutez le lait chaud petit à petit, sans cesser de remuer.","Remettez sur le feu, au bain-marie, jusqu’à ce que la crème épaississe. Laissez refroidir.","Découpez la pâte feuilletée en disques et garnissez-en des moules à madeleines en appuyant bien sur les bords.","Remplissez chaque moule de crème et enfournez-les pendant 12 à 15 minutes, jusqu'à ce qu'ils prennent une couleur dorée.","À servir tiède, saupoudré de cannelle."],
+"tip":"Un four bien chaud, voilà le secret pour obtenir une surface dorée et une crème encore légèrement tremblotante.",
+"sw":{"sem-gluten":[[0,"pâte feuilletée (320 g)","pâte feuilletée sans gluten"],[5,"farine","farine sans gluten (riz + maïs)"]],"sem-lactose":[[1,"lait","boisson végétale (avoine, soja ou coco)"],[2,"crème","crème végétale (ou de coco)"]],"sem-ovos":[[4,"jaunes d'œufs","1 c. à soupe de lin moulu + 3 d'eau (par œuf)"]],"vegano":[[1,"lait","boisson végétale"],[2,"crème","crème végétale"],[4,"jaunes d'œufs","lin moulu + eau ou aquafaba"]],"low-carb":[[0,"pâte feuilletée (320 g)","pâte low-carb aux amandes"],[3,"sucre","érythritol"],[5,"farine","farine d'amande ou de coco"]],"diabetes":[[0,"pâte feuilletée (320 g)","pâtes complètes, portion plus petite"],[3,"sucre","version sans sucre (érythritol)"],[5,"farine","farine complète"]]}
+}
 }
 };
